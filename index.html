@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play App - Entertainment Hub</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="top-bar">
+    <div class="left">
+        <h1>Play App</h1>
+        <p class="subtitle">Your entertainment hub with curated content across multiple categories</p>
+    </div>
+
+    <!-- USER MENU -->
+    <div class="user-menu">
+        <div class="user-icon" onclick="toggleMenu()">
+            👤
+        </div>
+
+        <div class="dropdown" id="dropdownMenu">
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+</header>
+
+        <div class="categories">
+            <button class="category-btn active" data-category="music">🎵 Music</button>
+            <button class="category-btn" data-category="games">🎮 Games</button>
+            <button class="category-btn" data-category="videos">🎬 Videos</button>
+            <button class="category-btn" data-category="podcasts">🎙️ Podcasts</button>
+            <button class="category-btn" data-category="books">📚 Books</button>
+        </div>
+
+        <div class="content-area">
+            <h2 class="category-title" id="current-category">🎵 Music</h2>
+            
+            <div class="items-grid" id="items-container">
+                <!-- Default items -->
+            </div>
+        </div>
+
+        <footer>
+            <p>Play App by &copy; 2026 - All your entertainment in one place</p>
+        </footer>
+    </div>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+</body>
+</html>
